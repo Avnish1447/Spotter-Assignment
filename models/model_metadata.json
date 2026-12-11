@@ -1,0 +1,68 @@
+{
+  "trained_at": "2026-12-11 12:02:28",
+  "random_seed": 42,
+  "train_date_min": "2025-01-01",
+  "train_date_max": "2025-10-31",
+  "models": {
+    "full": {
+      "artifact": "model_full.joblib",
+      "n_rows": 48000,
+      "n_features": 45,
+      "train_seconds": 1.14,
+      "params": {
+        "max_iter": 600,
+        "learning_rate": 0.03,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 40,
+        "l2_regularization": 5.0
+      }
+    },
+    "december": {
+      "artifact": "model_december.joblib",
+      "n_rows": 48000,
+      "n_features": 39,
+      "train_seconds": 1.47,
+      "params": {
+        "max_iter": 600,
+        "learning_rate": 0.03,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 40,
+        "l2_regularization": 5.0
+      }
+    }
+  },
+  "cv_summary": {
+    "full": {
+      "timestamp": "2026-12-11 12:01:46",
+      "model_name": "HistGBR_log1p_tuned_3",
+      "feature_set": "full",
+      "target_transform": "log1p",
+      "params": "{\"l2_regularization\": 5.0, \"learning_rate\": 0.03, \"max_iter\": 600, \"max_leaf_nodes\": 31, \"min_samples_leaf\": 40}",
+      "cv_mean_rmse": 650.4407,
+      "cv_std_rmse": 5.21,
+      "cv_mean_mae": 156.1102,
+      "cv_mean_r2": 0.81713,
+      "cv_mean_medae": 60.4938,
+      "oot_fold3_rmse": 649.9554,
+      "oot_fold3_mae": 155.6205,
+      "oot_fold3_r2": 0.8186,
+      "train_seconds": 3.11
+    },
+    "december": {
+      "timestamp": "2026-12-11 12:02:04",
+      "model_name": "HistGBR_log1p_tuned_3",
+      "feature_set": "december",
+      "target_transform": "log1p",
+      "params": "{\"l2_regularization\": 5.0, \"learning_rate\": 0.03, \"max_iter\": 600, \"max_leaf_nodes\": 31, \"min_samples_leaf\": 40}",
+      "cv_mean_rmse": 653.4599,
+      "cv_std_rmse": 8.1169,
+      "cv_mean_mae": 171.5344,
+      "cv_mean_r2": 0.81536,
+      "cv_mean_medae": 77.9891,
+      "oot_fold3_rmse": 643.0253,
+      "oot_fold3_mae": 139.4563,
+      "oot_fold3_r2": 0.82245,
+      "train_seconds": 3.72
+    }
+  }
+}
